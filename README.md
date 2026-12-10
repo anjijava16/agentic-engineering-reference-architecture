@@ -260,7 +260,7 @@ Frameworks to explore:
 - Google ADK.
 - LangGraph.
 - LangChain.
-- AutoGen.
+- Deepagents.
 - Claude Agent SDK.
 
 ### 4.3 Model Abstraction Layer
