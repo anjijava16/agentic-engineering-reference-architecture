@@ -376,7 +376,7 @@ The project will explore technologies across several layers.
 
 | Area | Technologies |
 |---|---|
-| Agent frameworks | Google ADK, LangGraph, LangChain, AutoGen |
+| Agent frameworks | Google ADK, LangGraph, LangChain, Deepagents,Claude Agent SDK |
 | Agent protocols | MCP, A2A |
 | Model abstraction | LiteLLM |
 | Observability | OpenTelemetry, Monocle |
